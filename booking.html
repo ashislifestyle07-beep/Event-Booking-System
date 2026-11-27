@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventify | Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Event<span>ify.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a class="active" href="booking.html">Book Tickets</a>
+        <a href="my-booking.html">My Booking</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <p class="tag">RESERVE YOUR SPOT</p>
+    <h1>Book Your <span>Tickets</span></h1>
+    <p>Select your seats and complete your booking.</p>
+</section>
+
+<section class="section booking-container">
+
+    <div class="booking-event-info">
+        <p class="tag">YOUR EVENT</p>
+        <h2 id="event-name">Music Night Live</h2>
+        <p id="event-details">📅 December 20, 2026 · 📍 Kolkata</p>
+    </div>
+
+    <h2 class="section-title">Select Your Seats</h2>
+
+    <div class="seat-legend">
+        <span><i class="legend-seat available"></i> Available</span>
+        <span><i class="legend-seat chosen"></i> Selected</span>
+        <span><i class="legend-seat occupied"></i> Booked</span>
+    </div>
+
+    <div class="stage">STAGE</div>
+
+    <div class="seat-layout" id="seat-layout">
+        <!-- JavaScript creates seats here -->
+    </div>
+
+    <div class="ticket-prices">
+        <div class="ticket-type vip">
+            <h3>VIP</h3>
+            <p>Rows A–B</p>
+            <strong>₹1,500</strong>
+        </div>
+        <div class="ticket-type premium">
+            <h3>Premium</h3>
+            <p>Rows C–D</p>
+            <strong>₹1,000</strong>
+        </div>
+        <div class="ticket-type standard">
+            <h3>Standard</h3>
+            <p>Rows E–H</p>
+            <strong>₹500</strong>
+        </div>
+    </div>
+
+    <div class="summary">
+        <div>
+            <p>Selected Seats</p>
+            <h3 id="selected-seats">None</h3>
+        </div>
+        <div>
+            <p>Tickets</p>
+            <h3 id="ticket-count">0</h3>
+        </div>
+        <div>
+            <p>Total Price</p>
+            <h3 id="total-price">₹0</h3>
+        </div>
+    </div>
+
+    <form id="booking-form" class="customer-form">
+        <h2>Customer Details</h2>
+
+        <div class="form-grid">
+            <div>
+                <label for="customer-name">Full Name</label>
+                <input id="customer-name" type="text" placeholder="Your full name" required>
+            </div>
+
+            <div>
+                <label for="customer-email">Email</label>
+                <input id="customer-email" type="email" placeholder="Your email address" required>
+            </div>
+
+            <div>
+                <label for="customer-phone">Phone</label>
+                <input id="customer-phone" type="tel" placeholder="10 digit mobile number" required>
+            </div>
+        </div>
+
+        <button type="submit" class="btn full-btn">Confirm Booking →</button>
+        <div id="booking-message" class="message"></div>
+    </form>
+
+</section>
+
+<footer>
+    <div class="logo">Event<span>ify.</span></div>
+    <p>© 2026 Eventify. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
